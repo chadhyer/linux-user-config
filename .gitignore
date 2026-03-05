@@ -9,3 +9,7 @@
 !zsh
 !zsh/.zshrc
 !zsh/.zshenv
+!cosmic
+!cosmic/*
+!cosmic/*/*
+!cosmic-initial-setup-done
