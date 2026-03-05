@@ -1,0 +1,38 @@
+# Ghostty configuration file
+#   View list of config options and default values:
+#     `ghostty +show-config --default --docs`
+#   Ghostty's website, at https://ghostty.org/docs/config.
+#
+# Reload config with `Ctrl + Shift + ,`
+# Some changes require restart to take effect.
+#
+# Config syntax: key=value, key = value
+# Example:
+# font-family = Iosevka
+# window-padding-x = 2
+# 
+# $# for comment, note that '#' is a valid config character
+# Example: background = #123abc
+# Empty values are used to reset config keys to default: key =
+#
+# Some config options have unique syntaxes for their value,
+# Example: resize-overlay-duration = 4s 200ms
+
+# Text
+foreground = #DADADA
+
+# Background
+background         = #11101B
+background-opacity = 0.8
+
+
+# Cursor
+cursor-color       = #FF4D4D
+cursor-opacity     = 0.8
+cursor-style       = block
+# cursor-style-blink =
+# cursor-text        =
+
+# Palette
+# N = #AABBCC (Where N can be 0-255)
+

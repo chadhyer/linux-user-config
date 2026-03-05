@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!shell
+!shell/alias
+!ghostty
+!ghostty/config
+!zsh
+!zsh/.zshrc
+!zsh/.zshenv

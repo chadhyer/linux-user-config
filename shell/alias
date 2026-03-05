@@ -1,0 +1,8 @@
+alias ls='ls --color=auto --group-directories-first'
+alias grep='grep --color=auto'
+alias ll='ls -alF'
+alias vi='nvim'
+alias vim='nvim'
+alias c='clear'
+alias df='df -h'
+alias du='du -sh * | sort'
