@@ -1,0 +1,12 @@
+[
+    Home,
+    Documents,
+    Downloads,
+    Music,
+    Pictures,
+    Videos,
+    Path("/home/chad/MNT/Superdrive"),
+    Path("/home/chad/MNT/Game4TB"),
+    Path("/home/chad/MNT/Game"),
+    Path("/home/chad/MNT/6TB"),
+]
